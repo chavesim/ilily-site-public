@@ -1,0 +1,535 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iLily — Assistente administrativa com IA para WhatsApp e Instagram</title>
+  <meta name="description" content="A iLily atende no WhatsApp e no Instagram, consulta a agenda, atualiza planilhas e organiza pendências. Experimente a demonstração interativa.">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" href="https://ilily.com.br/assets/ilily-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/demo.a0f8ac269979.js" defer></script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    section[id], main[id], .legacy-anchor { scroll-margin-top: 1rem; }
+    .legacy-anchor { display: block; height: 0; }
+    .brand-logo { width: 7.25rem; height: auto; }
+    .brand-logo-footer { width: 6.75rem; height: auto; }
+    .media-video { display: block; width: 100%; height: auto; background: #091713; }
+    .case-video-frame { width: min(100%, 19rem); margin-inline: auto; }
+    .media-gallery summary { cursor: pointer; }
+    .media-gallery img { display: block; width: 100%; height: auto; }
+    @media (max-width: 767px) {
+      .mobile-nav { overflow-x: auto; white-space: nowrap; }
+      .panel-heading, .panel-tile-heading { flex-wrap: wrap; }
+    }
+    @media (max-width: 400px) {
+      .site-header-row { gap: 0.5rem; padding-inline: 1rem; }
+      .site-header-row > div a { padding-inline: 0.75rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/editorial.5ea75d993911.css">
+  <link rel="stylesheet" href="assets/petshop-case.css">
+<link rel="stylesheet" href="assets/pataponto-case.css">
+<link rel="stylesheet" href="assets/ilily-institucional-home.css">
+<style>
+.cover h1.brand-slogan{font-size:clamp(36px,5.05vw,78px);line-height:1.07;max-width:20ch;text-wrap:balance}
+.cover h1.brand-slogan em{display:block}
+@media(max-width:700px){.cover h1.brand-slogan{font-size:clamp(32px,8.6vw,52px);line-height:1.1;max-width:17ch;text-wrap:wrap}}
+</style>
+<link rel="stylesheet" href="assets/prisma-case-20261215/prisma.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-dew selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Navigation Bar -->
+    <a href="#topo" class="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-3 focus:bg-light-surface focus:p-3">Ir para o conteúdo</a>
+    <header class="mast">
+      <div class="wrap">
+        <a href="#topo"><img src="https://ilily.com.br/assets/ilily-logo-light.svg" width="112" height="40" alt="iLily"></a>
+        <nav aria-label="Navegação principal">
+          <a href="#recursos">Recursos</a>
+          <a href="#video">Vídeo</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="por-dentro-da-ilily.html">Por dentro</a>
+        </nav>
+        <a class="action" href="#contato">Fale conosco <span aria-hidden="true">↘</span></a>
+      </div>
+    </header>
+    <main id="topo" tabindex="-1">
+      <span id="conteudo" class="legacy-anchor"></span>
+      <span id="inicio" class="legacy-anchor"></span>
+      <section class="cover">
+        <img src="https://ilily.com.br/assets/fachada-ilily.png" width="1200" height="675" fetchpriority="high" alt="A luz da iLily continua acesa na vitrine à noite.">
+        <div class="wrap">
+          <p class="rubric">Assistente administrativa com IA</p>
+          <h1 class="brand-slogan">Seu neg&oacute;cio mais simples, <em>Seu futuro mais inteligente</em></h1>
+          <p class="lead">A iLily responde no WhatsApp e no Instagram, consulta horários livres e confirma a reserva mesmo depois do expediente.</p>
+          <div class="actions">
+            <a class="action" href="#video">Assistir ao institucional <span aria-hidden="true">▶</span></a>
+            <a class="watch" href="#painel">Simular uma conversa</a>
+          </div>
+          <div class="snippet" role="group" aria-label="Exemplo de conversa">
+            <p>Tem horário amanhã? <small>21:13</small></p>
+            <p><b>iLily</b> Tenho às 15h ou às 16h30. Qual prefere?</p>
+          </div>
+        </div>
+      </section>
+      <section id="video" class="ilily-institucional" aria-labelledby="institucional-titulo">
+        <div class="wrap ilily-institucional-grid">
+          <div class="ilily-institucional-copy">
+            <p class="rubric">Institucional · 1min30s</p>
+            <h2 id="institucional-titulo">A loja fecha.<br><em>O atendimento continua.</em></h2>
+            <p>Conheça a iLily e veja como sua equipe pode manter o atendimento e a agenda em dia, mesmo depois do expediente.</p>
+          </div>
+          <figure class="ilily-institucional-player">
+            <video controls playsinline preload="none" width="1600" height="900"
+              poster="https://ilily.com.br/assets/ilily-institucional-pataponto-20261215-capa.webp" aria-label="Filme institucional da iLily, 1 minuto e 30 segundos">
+              <source media="(min-width: 900px) and (pointer: fine)" src="https://ilily.com.br/assets/ilily-institucional-pataponto-20261215-4k.mp4" type="video/mp4">
+              <source src="https://ilily.com.br/assets/ilily-institucional-pataponto-20261215-720p.mp4" type="video/mp4">
+              <a href="https://ilily.com.br/assets/ilily-institucional-pataponto-20261215-720p.mp4">Abrir o filme da iLily</a>
+            </video>
+          </figure>
+        </div>
+      </section>
+
+      <section id="recursos" class="wrap spread">
+        <div>
+          <p class="rubric">Recursos</p>
+          <h2>Uma mensagem,<br><em>um horário marcado.</em></h2>
+          <a class="under" href="#painel">Simular uma conversa ↘</a>
+        </div>
+        <ol>
+          <li><h3>Atendimento</h3><p>“Tem horário amanhã?” A iLily entende texto e áudio no WhatsApp e no Instagram.</p></li>
+          <li><h3>Agenda</h3><p>Consulta os horários livres e confirma a escolha na própria conversa.</p></li>
+          <li><h3>Planilhas</h3><p>Registra os dados do atendimento para a equipe consultar depois.</p></li>
+          <li><h3>Pendências</h3><p>Se o pedido precisa de alguém da equipe, a iLily cria uma tarefa com o histórico da conversa.</p></li>
+        </ol>
+      </section>
+
+      <!-- 4. Interactive Split-Screen Product Simulator -->
+      <span id="demo" class="legacy-anchor"></span>
+      <section id="painel" aria-label="Demonstração da iLily" class="py-2xl lg:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-lg lg:px-page-margin flex flex-col gap-xl">
+          <!-- Section Header + Scenario Selector Tabs -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-lg">
+            <div class="max-w-xl flex flex-col gap-sm">
+              <span class="inline-flex items-center gap-xs font-label text-label-md text-botanical-emerald">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">sync_alt</span>
+                <span data-design-text-token="label-md">Simulação com dados fictícios</span>
+              </span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Teste o <em class="italic font-semibold text-lily-coral">atendimento</em>
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Escolha uma resposta no chat e veja o que a iLily registra no painel.
+              </p>
+            </div>
+
+            <!-- 3 Scenario Selector Tabs -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" role="group" aria-label="Cenários de atendimento da iLily" class="inline-flex flex-wrap items-center gap-xs p-1.5 rounded-full bg-botanical-linen border border-light-outline w-fit">
+              <button type="button" id="sim-tab-1" data-scenario="agendar" aria-pressed="true" class="sim-tab rounded-full px-md py-2 font-label text-label-lg bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-lg">Agendar</span>
+              </button>
+              <button type="button" id="sim-tab-2" data-scenario="duvidas" aria-pressed="false" class="sim-tab rounded-full px-md py-2 font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">
+                <span data-design-text-token="label-lg">Dúvidas</span>
+              </button>
+              <button type="button" id="sim-tab-3" data-scenario="pendencia" aria-pressed="false" class="sim-tab rounded-full px-md py-2 font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">
+                <span data-design-text-token="label-lg">Orçamento</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Split-Screen Simulator Container -->
+          <div class="simulator grid grid-cols-1 lg:grid-cols-12 gap-lg items-stretch">
+
+            <!-- Left Side: Realistic Live Chat Window (6 cols) -->
+            <div class="lg:col-span-6 rounded-2xl bg-light-surface-container border border-light-outline shadow-[0_16px_40px_-10px_rgba(15,36,30,0.08)] overflow-hidden flex flex-col">
+              <!-- Midnight Cypress Chat Header -->
+              <div class="bg-dark-surface-container px-lg py-md flex items-center justify-between gap-md">
+                <div class="flex items-center gap-md">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-outline text-dark-on-surface">
+                    <span class="material-symbols-outlined text-title-md text-warm-nectar" aria-hidden="true">auto_awesome</span>
+                  </span>
+                  <div>
+                    <p id="chat-channel-title" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">WhatsApp Business · Ateliê Clara</p>
+                    <div class="flex items-center gap-xs">
+                      <span class="w-2 h-2 rounded-full bg-botanical-emerald" aria-hidden="true"></span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant">iLily ativa</span>
+                    </div>
+                  </div>
+                </div>
+                <span id="chat-time-badge" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant tabular-nums">Agora</span>
+              </div>
+
+              <!-- Chat Messages Area -->
+              <div id="sim-chat-messages" role="log" aria-label="Conversa de demonstração" class="flex-1 bg-light-surface p-lg flex flex-col gap-md min-h-[320px]">
+                <!-- Populated by JS on load & scenario switch -->
+              </div>
+
+              <!-- Interactive Quick-Reply Buttons -->
+              <div class="bg-light-surface-container border-t border-light-outline px-lg py-md flex flex-col gap-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Responda como cliente</span>
+                <div id="sim-quick-replies" class="flex flex-wrap items-center gap-sm">
+                  <!-- Populated by JS -->
+                </div>
+                <p id="sim-result" role="status" aria-atomic="true"></p>
+                <button id="sim-reset" type="button" class="self-start text-label-lg underline" hidden>Reiniciar cenário</button>
+              </div>
+            </div>
+
+            <!-- Right Side: Synchronized Painel da iLily (6 cols) -->
+            <div id="registros" class="lg:col-span-6 rounded-2xl bg-light-surface-container border border-light-outline shadow-[0_16px_40px_-10px_rgba(15,36,30,0.08)] p-xl flex flex-col justify-between gap-lg">
+              <div class="panel-heading flex items-center justify-between gap-md pb-md border-b border-light-outline">
+                <div class="flex items-center gap-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-sage-dew text-botanical-emerald">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+                  </span>
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Painel da iLily</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Registros desta conversa</p>
+                  </div>
+                </div>
+                <span id="panel-sync-badge" class="inline-flex items-center gap-xs rounded-full bg-sage-dew text-on-sage-dew px-3 py-1 font-label text-label-md">
+                  <span class="w-2 h-2 rounded-full bg-botanical-emerald" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md">Em sincronia</span>
+                </span>
+              </div>
+
+              <!-- 4 Structured Tiles -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-md flex-1">
+                <!-- Tile 1: Atendimento -->
+                <div class="rounded-xl bg-light-surface border border-light-outline p-md flex flex-col justify-between gap-sm">
+                  <div class="panel-tile-heading flex items-center justify-between gap-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Atendimento</span>
+                    <span id="tile-atendimento-status" class="rounded-full bg-botanical-emerald text-on-botanical-emerald px-2.5 py-0.5 font-label text-label-md">Confirmado</span>
+                  </div>
+                  <p id="tile-atendimento-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Marina Costa</p>
+                  <p id="tile-atendimento-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Canal: WhatsApp · Triagem concluída</p>
+                </div>
+
+                <!-- Tile 2: Agenda -->
+                <div class="rounded-xl bg-light-surface border border-light-outline p-md flex flex-col justify-between gap-sm">
+                  <div class="panel-tile-heading flex items-center justify-between gap-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Agenda</span>
+                    <span id="tile-agenda-status" class="rounded-full bg-botanical-emerald text-on-botanical-emerald px-2.5 py-0.5 font-label text-label-md">Confirmado</span>
+                  </div>
+                  <p id="tile-agenda-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">Quinta, 15:00</p>
+                  <p id="tile-agenda-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Consultoria presencial · Sala 2</p>
+                </div>
+
+                <!-- Tile 3: Planilha -->
+                <div class="rounded-xl bg-light-surface border border-light-outline p-md flex flex-col justify-between gap-sm">
+                  <div class="panel-tile-heading flex items-center justify-between gap-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Planilha</span>
+                    <span id="tile-planilha-status" class="rounded-full bg-botanical-emerald text-on-botanical-emerald px-2.5 py-0.5 font-label text-label-md">Registrado</span>
+                  </div>
+                  <p id="tile-planilha-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">Linha #148 atualizada</p>
+                  <p id="tile-planilha-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nome, telefone e serviço salvos</p>
+                </div>
+
+                <!-- Tile 4: Pendências -->
+                <div class="rounded-xl bg-light-surface border border-light-outline p-md flex flex-col justify-between gap-sm">
+                  <div class="panel-tile-heading flex items-center justify-between gap-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pendências</span>
+                    <span id="tile-pendencias-status" class="rounded-full bg-sage-dew text-on-sage-dew px-2.5 py-0.5 font-label text-label-md">Sem pendências</span>
+                  </div>
+                  <p id="tile-pendencias-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Fluxo 100% autônomo</p>
+                  <p id="tile-pendencias-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nenhuma ação manual necessária</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <details class="media-gallery rounded-2xl border border-light-outline bg-botanical-linen p-lg">
+            <summary class="font-label text-label-lg">Ver imagens do painel e dos três fluxos</summary>
+            <div class="mt-md grid grid-cols-1 md:grid-cols-2 gap-md">
+              <figure class="overflow-hidden rounded-xl border border-light-outline bg-light-surface-container">
+                <img src="https://ilily.com.br/assets/painel-ilily.png" width="1376" height="768" loading="lazy" decoding="async" alt="Painel ilustrativo com horários confirmados, registros na planilha e pendências.">
+                <figcaption class="px-md py-sm font-label text-label-lg">Painel da iLily</figcaption>
+              </figure>
+              <figure class="overflow-hidden rounded-xl border border-light-outline bg-light-surface-container">
+                <img src="https://ilily.com.br/assets/fluxo-agenda-ilily.png" width="1376" height="768" loading="lazy" decoding="async" alt="Marina escolhe 16h30 na conversa e o horário aparece como confirmado na agenda.">
+                <figcaption class="px-md py-sm font-label text-label-lg">Agendar horário</figcaption>
+              </figure>
+              <figure class="overflow-hidden rounded-xl border border-light-outline bg-light-surface-container">
+                <img src="https://ilily.com.br/assets/fluxo-atendimento-ilily.png" width="1376" height="768" loading="lazy" decoding="async" alt="Conversa de Rafael no Instagram ao lado do registro de atendimento.">
+                <figcaption class="px-md py-sm font-label text-label-lg">Responder dúvidas</figcaption>
+              </figure>
+              <figure class="overflow-hidden rounded-xl border border-light-outline bg-light-surface-container">
+                <img src="https://ilily.com.br/assets/fluxo-pendencia-ilily.png" width="1376" height="768" loading="lazy" decoding="async" alt="Camila solicita um orçamento pelo WhatsApp e o pedido aparece nas pendências.">
+                <figcaption class="px-md py-sm font-label text-label-lg">Registrar pendência</figcaption>
+              </figure>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 5. Commercial Video Band (Deep Cypress Dark Theater) -->
+      <section id="video-curto" class="bg-dark-surface text-dark-on-surface py-2xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center">
+          <!-- Left Editorial Column (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col items-start gap-lg">
+            <span class="inline-flex items-center gap-sm rounded-full bg-dark-surface-container border border-dark-outline px-md py-1.5 font-label text-label-md text-dark-on-surface-variant">
+              <span class="w-2 h-2 rounded-full bg-lily-coral" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="tabular-nums">Vídeo comercial · 15 s</span>
+            </span>
+
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-dark-on-surface text-balance">
+              Da primeira mensagem <em class="italic font-semibold text-warm-nectar">ao painel organizado.</em>
+            </h2>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              Veja como uma mensagem pode virar um agendamento, um registro de atendimento ou uma tarefa para a equipe.
+            </p>
+
+            <div class="flex flex-col gap-sm pt-xs">
+              <div class="flex items-center gap-sm text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md text-botanical-emerald" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Compreende áudios naturais e gírias do dia a dia</span>
+              </div>
+              <div class="flex items-center gap-sm text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md text-botanical-emerald" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Respeita horários de pausa e regras do seu negócio</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 overflow-hidden rounded-2xl border border-dark-outline bg-dark-surface-container">
+            <video class="media-video" controls playsinline preload="none" width="1280" height="720"
+              data-poster="https://ilily.com.br/assets/ilily-comercial-capa.png" aria-label="Vídeo comercial da iLily">
+              <source src="https://ilily.com.br/assets/ilily-comercial.mp4" type="video/mp4">
+              <track kind="captions" src="https://ilily.com.br/assets/ilily-comercial.pt-BR.vtt" srclang="pt-BR" label="Português (Brasil)" default>
+              <a href="https://ilily.com.br/assets/ilily-comercial.mp4">Abrir o vídeo comercial da iLily</a>
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <div id="portfolio" class="wrap collection">
+        <h2>Portfólio</h2>
+        <nav aria-label="Projetos"><a href="#adega">01 · Adega Hub</a><a href="#petshop">03 / Pataponto</a><a href="#prisma">04 / Prisma Ocupacional</a></nav>
+      </div>
+      <section id="adega" aria-label="Adega Hub" class="wrap spread">
+        <div>
+          <p class="rubric">01 / Adega Hub · Simulação</p>
+          <h2>Ainda tem <em>gelo?</em></h2>
+          <p class="lead">Dois pedidos, um saco de gelo. Quem está no balcão vai levar o último.</p>
+          <p>Dê baixa no balcão e veja o saldo que a equipe consulta para responder no WhatsApp.</p>
+          <div class="stock">
+            <div class="stock-line">
+              <strong>Gelo em cubos · 5 kg</strong>
+              <p id="balance" role="status" aria-atomic="true">1 saco</p>
+            </div>
+            <p id="stock-answer" hidden>Agora a equipe pode avisar no WhatsApp que o gelo acabou.</p>
+            <button class="action" type="button" aria-controls="balance stock-answer">Dar baixa no último saco</button>
+            <a class="watch" href="#video-adega">Ver vídeo · 18,4 s <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure>
+          <video id="video-adega" controls playsinline preload="none" width="1080" height="1920" data-poster="https://ilily.com.br/assets/adega-hub-comercial.jpg" aria-label="Adega Hub, demonstração de pedidos e estoque">
+            <source src="https://ilily.com.br/assets/adega-hub-comercial.mp4" type="video/mp4">
+            <track kind="subtitles" src="https://ilily.com.br/assets/adega-hub-comercial.vtt" srclang="pt-BR" label="Português · Textos na tela">
+            <a href="https://ilily.com.br/assets/adega-hub-comercial.mp4">Abrir vídeo do Adega Hub</a>
+          </video>
+          <figcaption>Adega Hub · Demonstração de produto · 18,4 s</figcaption>
+          <details class="video-text">
+            <summary>Ler a descrição do vídeo</summary>
+            <p>“Oi, ainda tem gelo?” A equipe registra um pedido de gelo pelo WhatsApp no mesmo painel usado no balcão. No vídeo, o saldo cai de 11 para 10 sacos e aparece o aviso de reposição. A simulação desta página mostra o que acontece com o último saco.</p>
+          </details>
+        </figure>
+      </section>
+      <script src="assets/adega.14e25fa629ce.js" defer></script>
+
+      <!-- 6. Real Case Study & Proof Section -->
+      
+
+<section id="petshop" aria-label="Automação para pet shops" class="wrap spread">
+        <figure class="pataponto-showcase">
+          <picture>
+            <source media="(max-width: 600px)" srcset="https://ilily.com.br/assets/pataponto-case-celular.png" width="390" height="844">
+            <img src="https://ilily.com.br/assets/pataponto-case-desktop.png" width="1440" height="900" loading="lazy" decoding="async" alt="Painel do Pataponto com atalhos para atendimento, agenda e vendas, decorado com uma ilustração de um cachorro e um gato">
+          </picture>
+          <figcaption>Interface do Pataponto, por iLily. Prévia com dados fictícios.</figcaption>
+        </figure>
+<div class="pet-copy">
+          <p class="rubric"><img class="pataponto-case-logo" src="https://ilily.com.br/assets/pataponto-case-logo.png" width="38" height="38" alt=""> 03 / Pataponto por iLily</p>
+          <h2>O dia a dia do pet shop<br><em>num só painel</em></h2>
+          <p class="lead">Organize a agenda de banho e tosa, acompanhe o atendimento e registre as vendas do balcão com baixa no estoque.</p>
+          <p>Na simulação ao lado, peça banho e tosa e escolha um horário. Se o balcão ocupá-lo antes da confirmação, o Pataponto oferece outros horários sem duplicar o agendamento.</p>
+          <p>A simulação usa dados fictícios e não envia mensagens.</p>
+          <details class="pet-video">
+            <summary>Ver o painel completo em ação (1min17s)</summary>
+            <video controls playsinline preload="none" aria-label="Demonstração do Pet Shop Alecrim com texto na tela" src="https://ilily.com.br/assets/petshop-alecrim-demo.mp4"></video>
+            <p>No vídeo, o balcão agenda um banho e tosa enquanto o tutor decide. O painel oferece outra vaga e confirma a reserva sem duplicar o horário.</p>
+          </details>
+        </div>
+        <div class="pet-chat" role="group" aria-label="Conversa simulada no WhatsApp do pet shop">
+          <div class="pet-head">
+            <span class="pet-avatar" aria-hidden="true"><span class="material-symbols-outlined">pets</span></span>
+            <p><strong>Pet Shop Alecrim</strong><small>Simulação · iLily ativa</small></p>
+          </div>
+          <div id="pet-log" role="log" aria-label="Mensagens da simulação">
+            <p class="pet-note">Simulação com nomes fictícios. Nenhuma mensagem é enviada.</p>
+          </div>
+          <div class="pet-controls">
+            <div id="pet-ask">
+              <p>Responda como tutor</p>
+              <button id="pet-start" type="button">Pedir banho e tosa no sábado de manhã</button>
+            </div>
+            <fieldset id="pet-options" hidden>
+              <legend>Horários livres no sábado de manhã</legend>
+            </fieldset>
+            <button id="pet-conflict" type="button" hidden>Simular o balcão ocupando o horário</button>
+            <button id="pet-confirm" type="button" aria-disabled="true" hidden>Confirmar reserva</button>
+            <p id="pet-status" role="status" aria-atomic="true"></p>
+            <a id="pet-see" class="watch" href="#pet-agenda" hidden>Ver agenda atualizada <span aria-hidden="true">↓</span></a>
+            <button id="pet-restart" type="button" hidden>Recomeçar simulação</button>
+          </div>
+        </div>
+        <div id="pet-agenda" class="pet-agenda">
+          <h3>Agenda de sábado</h3>
+          <p>Banho e tosa · agenda simulada</p>
+          <ol id="pet-slots">
+            <li data-time="08:00" data-label="8h" data-pet="Thor" data-state="busy"><b>8h</b><span>Reservado · Thor</span></li>
+            <li data-time="09:30" data-label="9h30" data-state="free"><b>9h30</b><span>Livre</span></li>
+            <li data-time="11:00" data-label="11h" data-state="free"><b>11h</b><span>Livre</span></li>
+            <li data-time="14:00" data-label="14h" data-state="free"><b>14h</b><span>Livre</span></li>
+          </ol>
+        </div>
+      </section>
+<script src="assets/petshop-case.js" defer></script>
+
+      <section id="prisma" class="wrap prisma-case" aria-labelledby="prisma-title">
+        <div class="prisma-intro">
+          <p class="rubric">04 / Prisma Ocupacional por iLily</p>
+          <h2 id="prisma-title">Do pedido do RH à <em>agenda da clínica</em></h2>
+          <p class="lead">O RH consulta os horários pelo chat. Só quando escolhe e confirma, a vaga entra na agenda da clínica com o mesmo protocolo.</p>
+          <p>Uma demonstração de atendimento administrativo em medicina ocupacional. Sem pacientes reais, laudos ou mensagens externas.</p>
+          <a class="prisma-link" href="#prisma-teste">Experimentar a simulação <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="prisma-film">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="https://ilily.com.br/assets/prisma-case-20261215/prisma-capa.jpg" aria-label="Vídeo de 30 segundos apresentando o Prisma Ocupacional">
+            <source src="https://ilily.com.br/assets/prisma-case-20261215/prisma-apresentacao-30s.webm" type="video/webm">
+            <source src="https://ilily.com.br/assets/prisma-case-20261215/prisma-apresentacao-30s.mp4" type="video/mp4">
+            <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-apresentacao-30s.mp4">Abrir o vídeo do Prisma</a>
+          </video>
+          <figcaption>Prisma em 30 segundos · vídeo com legendas. <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-apresentacao-30s.mp4">Abrir MP4</a></figcaption>
+        </figure>
+        <div id="prisma-teste" class="prisma-demo">
+          <header><p class="prisma-eyebrow">Demonstração · dados fictícios</p><h3>Teste um agendamento admissional</h3><p>Acompanhe um pedido do RH da Oficina Aurora. Esta simulação roda só no navegador.</p></header>
+          <div class="prisma-flow">
+            <div class="prisma-box">
+              <strong>Chat do RH</strong>
+              <div id="prisma-log" class="prisma-log" role="status" aria-atomic="true">O RH precisa marcar um exame admissional na Unidade Centro.</div>
+              <button id="prisma-request" type="button">Pedir horários</button>
+              <form id="prisma-form" hidden>
+                <fieldset><legend>Escolha o horário</legend><label><input type="radio" name="horario" value="14:00" required> 14h</label><label><input type="radio" name="horario" value="15:00" required> 15h</label></fieldset>
+                <button type="submit">Confirmar horário</button>
+              </form>
+              <button id="prisma-reset" class="prisma-reset" type="button" hidden>Recomeçar simulação</button>
+            </div>
+            <div class="prisma-box">
+              <strong>Agenda da clínica</strong>
+              <p>Unidade Centro · quinta-feira</p>
+              <ul class="prisma-slots"><li><b>14h</b><span id="prisma-14">Livre</span></li><li><b>15h</b><span id="prisma-15">Livre</span></li></ul>
+              <p id="prisma-protocol" role="status" aria-atomic="true">Nenhuma vaga reservada.</p>
+            </div>
+          </div>
+        </div>
+        <div class="prisma-gallery">
+          <h3>Conheça o painel por dentro</h3>
+          <p>Quatro capturas da demo original, do chat ao registro na agenda. Toque para ampliar.</p>
+          <div class="prisma-thumbs">
+            <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-1.png" target="_blank" rel="noopener"><img src="https://ilily.com.br/assets/prisma-case-20261215/prisma-1.png" width="1600" height="900" alt="Horários no chat na demonstração do Prisma" loading="lazy" decoding="async"><span>01 · Horários no chat</span></a>
+            <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-2.png" target="_blank" rel="noopener"><img src="https://ilily.com.br/assets/prisma-case-20261215/prisma-2.png" width="1600" height="900" alt="Confirmação e protocolo na demonstração do Prisma" loading="lazy" decoding="async"><span>02 · Confirmação e protocolo</span></a>
+            <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-3.png" target="_blank" rel="noopener"><img src="https://ilily.com.br/assets/prisma-case-20261215/prisma-3.png" width="1600" height="900" alt="Solicitação no CRM na demonstração do Prisma" loading="lazy" decoding="async"><span>03 · Solicitação no CRM</span></a>
+            <a href="https://ilily.com.br/assets/prisma-case-20261215/prisma-4.png" target="_blank" rel="noopener"><img src="https://ilily.com.br/assets/prisma-case-20261215/prisma-4.png" width="1600" height="900" alt="Vaga na agenda na demonstração do Prisma" loading="lazy" decoding="async"><span>04 · Vaga na agenda</span></a>
+          </div>
+          <a class="prisma-link" href="#contato">Quero conversar sobre o Prisma <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <script src="assets/prisma-case-20261215/prisma.js" defer></script>
+
+      <!-- 7. Final Conversion CTA Band -->
+      <section id="contato" aria-labelledby="titulo-contato" class="pb-2xl lg:pb-section px-lg lg:px-page-margin bg-light-surface">
+        <div class="max-w-7xl mx-auto rounded-2xl bg-dark-surface text-dark-on-surface border border-dark-outline p-xl lg:p-2xl relative overflow-hidden">
+          <!-- Subtle Lily Coral & Botanical Motif Accent -->
+          <div class="absolute right-0 top-0 bottom-0 w-72 opacity-20 pointer-events-none hidden lg:flex items-center justify-center" aria-hidden="true">
+            <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M120 215C120 215 45 165 45 100C45 64 73 40 104 48C112 50 117 56 120 64C123 56 128 50 136 48C167 40 195 64 195 100C195 165 120 215 120 215Z" fill="#D95D47"></path>
+              <path d="M120 42L131 76L165 87L131 98L120 132L109 98L75 87L109 76L120 42Z" fill="#E8A338"></path>
+            </svg>
+          </div>
+
+          <div class="relative z-10 max-w-2xl flex flex-col items-start gap-lg">
+            <p class="rubric">Contato</p>
+            <h2 id="titulo-contato">Vamos <em>conversar?</em></h2>
+            <p class="lead">Conte como você atende seus clientes e tire suas dúvidas sobre a iLily.</p>
+            <div class="contact-actions">
+              <a class="action" href="https://ilily.com.br/#contato" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da iLily (abre em nova aba)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3.6 17A9.6 9.6 0 1 1 7 20.4L2 22Z"/>
+                  <path fill="currentColor" stroke="none" d="M8.4 6.5c.6 0 .8.1 1 .6l1 2.3c.2.5-.5 1.1-1 1.7.8 1.6 2.1 2.8 3.8 3.4l1.1-1.3c.2-.2.5-.2.8-.1l2.3 1.1c.5.2.4 1.3-.1 2-1 1.4-2.6 1.5-4.6.7C10 15.8 7 13 6.4 10.1c-.3-1.6.6-3.6 2-3.6Z"/>
+                </svg>
+                WhatsApp <span aria-hidden="true">↗</span>
+              </a>
+              <a class="action instagram" href="https://www.instagram.com/ilily.oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da iLily, @ilily.oficial (abre em nova aba)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/>
+                </svg>
+                Instagram <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-dark-surface-container text-dark-on-surface border-t border-dark-outline">
+      <div class="max-w-7xl mx-auto px-lg lg:px-page-margin py-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-lg">
+        <div class="flex flex-col items-start gap-xs">
+          <img class="brand-logo-footer" src="https://ilily.com.br/assets/ilily-logo-light.svg" width="156" height="56" loading="lazy" alt="iLily">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Seu neg&oacute;cio mais simples, Seu futuro mais inteligente</p>
+        </div>
+
+        <nav aria-label="Links do rodapé" class="flex flex-wrap items-center gap-lg">
+          <a href="#video" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Vídeo</span>
+          </a>
+          <a href="#recursos" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Recursos</span>
+          </a>
+          <a href="#painel" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          
+          <a href="por-dentro-da-ilily.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">
+            Por dentro da iLily
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

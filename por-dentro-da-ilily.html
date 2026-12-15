@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça o fluxo técnico da iLily no estudo de caso de fotografia autoral, do Instagram ao contrato.">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta property="og:title" content="Por dentro da iLily | Fotografia autoral">
+  <meta property="og:description" content="Veja como a iLily transforma pedidos no Instagram em reservas, contratos em PDF e registros comerciais no estudo de caso de fotografia autoral.">
+  <meta property="og:image" content="assets/fachada-ilily.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://ilily.com.br/assets/ilily-icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>Por dentro da iLily | Fotografia autoral</title>
+</head>
+<body>
+  <header class="site-header nav">
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="iLily, início">
+        <img src="https://ilily.com.br/assets/ilily-logo.svg" alt="" width="156" height="56">
+      </a>
+      <nav class="inside-nav" aria-label="Navegação principal">
+        <a class="nav-link nav-home" href="index.html">Início</a>
+        <a class="nav-link" href="#fluxo">Fluxo</a>
+        <a class="nav-link" href="#arquitetura">Arquitetura</a>
+        <a class="nav-link nav-inside" href="por-dentro-da-ilily.html" aria-current="page">Por dentro da iLily</a>
+        <a class="nav-link nav-demo" href="index.html#demo">Demonstração</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="inside-hero" aria-labelledby="titulo">
+      <div class="wrap inside-hero-layout">
+        <div>
+          <p class="eyebrow-pill"><span class="live-dot" aria-hidden="true"></span> Caso de fotografia autoral</p>
+          <h1 id="titulo">Por dentro<br>da <em>iLily.</em></h1>
+          <p class="lead">Veja como o concierge cognitivo descrito por Lucas Freitas transforma pedidos no Instagram em reservas, contratos e registros para o estúdio.</p>
+          <div class="hero-actions">
+            <a class="button" href="index.html#video-caso">Assistir ao estudo de caso <span aria-hidden="true">▷</span></a>
+            <a class="text-action" href="https://ilily.com.br/assets/o-concierge-cognitivo.pdf">Abrir apresentação em PDF <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ol class="inside-flow" aria-label="Resumo do fluxo operacional">
+          <li><strong>Receber a mensagem</strong><span>Instagram Direct · texto ou áudio</span></li>
+          <li><strong>Encontrar um horário</strong><span>Google Calendar · disponibilidade e intervalos</span></li>
+          <li><strong>Gerar e enviar o contrato</strong><span>Gotenberg · WhatsApp Business</span></li>
+          <li><strong>Registrar o fechamento</strong><span>Google Sheets · pacote, reserva e status</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="inside-section" id="fluxo" aria-labelledby="fluxo-titulo">
+      <div class="wrap inside-split">
+        <div>
+          <p class="eyebrow"><span></span> Fluxo operacional</p>
+          <h2 id="fluxo-titulo">Da primeira mensagem ao contrato.</h2>
+          <p class="lead">A automação assume as etapas repetitivas que disputam tempo com ensaios e edição.</p>
+        </div>
+        <div class="inside-details">
+          <details open>
+            <summary>Atendimento no Instagram</summary>
+            <p>O agente recebe mensagens e transcreve notas de voz enviadas pelo Direct. No fluxo descrito, uma pausa curta e respostas em mensagens menores acompanham a cadência natural da conversa.</p>
+          </details>
+          <details>
+            <summary>Disponibilidade e reserva</summary>
+            <p>A consulta ao Google Calendar considera disponibilidade, intervalos entre sessões, tempo de deslocamento e preferências do cliente. A configuração prevê tratamento de conflitos de reserva e apresenta ao cliente apenas as opções pertinentes.</p>
+          </details>
+          <details>
+            <summary>Contrato e entrega</summary>
+            <p>O Gotenberg renderiza o contrato em PDF a partir de um modelo. Em seguida, o fluxo encaminha o documento pelo WhatsApp Business e pode incluir um cupom privado para incentivar o pagamento do sinal.</p>
+          </details>
+          <details>
+            <summary>Registro comercial</summary>
+            <p>O Google Sheets reúne o contato, o pacote escolhido, a data da reserva e o status do contrato para acompanhamento do estúdio.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inside-section inside-architecture" id="arquitetura" aria-labelledby="arquitetura-titulo">
+      <div class="wrap inside-split">
+        <div>
+          <p class="eyebrow"><span></span> Arquitetura do caso</p>
+          <h2 id="arquitetura-titulo">O que coordena o fluxo.</h2>
+          <p class="lead">O n8n orquestra os 48 nós descritos no estudo e aciona cada integração. O Gemini Flash-Lite interpreta a conversa, e o desenho prevê tratamento de exceções e rotas alternativas.</p>
+        </div>
+        <dl class="inside-stack">
+          <div><dt>Instagram Graph API</dt><dd>Recebe os contatos e notas de voz do Direct.</dd></div>
+          <div><dt>Google Calendar API</dt><dd>Consulta a agenda e organiza a reserva sem conflitos.</dd></div>
+          <div><dt>Gotenberg</dt><dd>Gera o PDF a partir do modelo de contrato.</dd></div>
+          <div><dt>WhatsApp Business API</dt><dd>Entrega o documento diretamente ao cliente.</dd></div>
+          <div><dt>Google Sheets API</dt><dd>Registra o andamento comercial para o estúdio.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="inside-section" id="dados" aria-labelledby="dados-titulo">
+      <div class="wrap inside-split">
+        <div>
+          <p class="eyebrow"><span></span> Tratamento de dados</p>
+          <h2 id="dados-titulo">O que acontece com os dados.</h2>
+        </div>
+        <div class="inside-prose">
+          <p>O estudo descreve o uso de criptografia ChaCha20, a coleta orientada pela finalidade do atendimento e a eliminação dos dados temporários da conversa após a consolidação do contrato.</p>
+          <p>O registro comercial guarda os dados associados ao fechamento, como o pacote, a data reservada e o status do contrato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="inside-section inside-results" id="resultados" aria-labelledby="resultados-titulo">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> Homologação e estimativa</p>
+        <h2 id="resultados-titulo">Resultados do caso de fotografia.</h2>
+        <dl class="inside-metrics">
+          <div><dt>57</dt><dd>Testes técnicos reportados</dd></div>
+          <div><dt>5</dt><dd>Simulações de ponta a ponta</dd></div>
+          <div><dt>100%</dt><dd>Sucesso na emissão de contratos e nas reservas, segundo a homologação relatada</dd></div>
+          <div><dt>+15 h</dt><dd>Economia semanal de trabalho administrativo estimada no estudo</dd></div>
+        </dl>
+        <p class="inside-source">Fonte do caso e dos números: <a href="https://ilily.com.br/assets/o-concierge-cognitivo.pdf">O Concierge Cognitivo, de Lucas Freitas</a>.</p>
+        <div class="hero-actions">
+          <a class="button button-on-dark" href="index.html#demo">Testar demonstração interativa <span aria-hidden="true">↗</span></a>
+          <a class="text-action" href="index.html">Voltar à página inicial <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="wrap footer-row">
+      <a class="brand" href="index.html" aria-label="iLily, voltar ao início">
+        <img src="https://ilily.com.br/assets/ilily-logo-light.svg" alt="" width="156" height="56">
+      </a>
+      <nav class="footer-links" aria-label="Navegação do rodapé">
+        <a href="index.html">Início</a>
+        <a href="index.html#recursos">Recursos</a>
+        <a href="index.html#painel">Painel</a>
+        <a href="index.html#demo">Demonstração</a>
+        <a href="por-dentro-da-ilily.html" aria-current="page">Por dentro da iLily</a>
+      </nav>
+      <p class="footer-tagline">Atendimento e agendamento com IA</p>
+    </div>
+  </footer>
+</body>
+</html>
